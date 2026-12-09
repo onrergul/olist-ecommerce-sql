@@ -8,7 +8,7 @@ How concentrated were sales, how did customer ratings vary with delivery perform
 | --- | --- |
 | Sales concentration | Across 96,478 delivered orders, merchandise value totaled R$13,221,498.11, averaging R$137.04 per order. The ten highest-value categories accounted for 62.43%. |
 | Delivery and ratings | Of 96,470 delivered orders with both dates available, 93.23% arrived by the estimated calendar date. Orders delivered on time or early averaged 4.29/5 across 89,443 reviewed orders. Late deliveries averaged 2.27/5 across 6,381 reviewed orders. |
-| Repeat purchases | Of 93,358 customers with a delivered order, 2,801 had at least two delivered orders during the observation period (3.00%). |
+| Repeat purchases | Of 93,358 customers with a delivered order, 2,801 had at least two delivered orders during the observation period (3.00%). | [View the case study presentation (PDF, Turkish)](presentation/olist-case-study-TR.pptx) |
 
 **Operational implication.** Investigate sellers with both high order volume and a high share of missed delivery dates. The 2.02-point rating gap is an observed association. A seller-level investigation should also consider carrier performance and delivery routes.
 
